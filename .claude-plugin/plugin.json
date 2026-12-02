@@ -1,0 +1,20 @@
+{
+  "name": "once",
+  "version": "1.0.0",
+  "description": "Music distribution for independent artists: see your ONCE releases, check where they are live on Spotify, Apple Music and other stores, track streams, and prepare and send new releases.",
+  "author": {
+    "name": "ONCE",
+    "url": "https://once.app"
+  },
+  "homepage": "https://once.app",
+  "keywords": [
+    "music",
+    "distribution",
+    "releases",
+    "streaming",
+    "mcp"
+  ],
+  "license": "LicenseRef-ONCE-Proprietary",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://beta.once.app/privacy"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "once": {
+      "type": "http",
+      "url": "https://beta.once.app/api/mcp/claude"
+    }
+  }
+}

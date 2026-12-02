@@ -1,0 +1,14 @@
+{
+  "name": "once",
+  "owner": { "name": "ONCE", "url": "https://once.app" },
+  "metadata": { "description": "ONCE music distribution for Claude.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "once",
+      "source": "./",
+      "description": "See your ONCE releases, check where they are live, track streams, and prepare and send new releases.",
+      "version": "1.0.0",
+      "category": "music"
+    }
+  ]
+}
